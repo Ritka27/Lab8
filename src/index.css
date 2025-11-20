@@ -1,0 +1,90 @@
+body {
+  margin: 0;
+  background-color: #000;  /* Чёрный фон */
+  color: #f5f5dc;  /* Бежевый текст */
+  font-family: Arial, sans-serif;
+}
+
+.app {
+  max-width: 500px;
+  margin: 0 auto;
+  padding: 20px;
+  background-color: #000;
+  color: #f5f5dc;
+}
+
+h1 {
+  text-align: center;
+  color: #f5f5dc;
+  border-bottom: 2px solid #006400;  /* Тёмно-зелёный border */
+  padding-bottom: 10px;
+}
+
+h2 {
+  color: #f5f5dc;
+  border-bottom: 1px solid #006400;
+  margin-top: 20px;
+  padding-bottom: 5px;
+}
+
+form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+input, select {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #006400;
+  border-radius: 4px;
+  background-color: #000;
+  color: #f5f5dc;
+}
+
+select option {
+  background-color: #000;
+  color: #f5f5dc;
+}
+
+button {
+  padding: 10px 15px;
+  background-color: #006400;  /* Тёмно-зелёный */
+  color: #f5f5dc;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #004d00;  /* Темнее зелёный на hover */
+}
+
+.category-section {
+  margin-bottom: 20px;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  border: 1px solid #006400;
+  margin-bottom: 5px;
+  border-radius: 4px;
+  background-color: #111;  /* Полутёмный для li */
+}
+
+li button {
+  background-color: #8b0000;  /* Тёмно-красный для удаления, но можно изменить на зелёный если хочешь */
+  padding: 5px 10px;
+}
+
+li button:hover {
+  background-color: #a00000;
+}
